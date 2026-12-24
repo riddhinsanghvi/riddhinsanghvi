@@ -9,7 +9,7 @@ Application security, from breaking web apps to building the tooling that scales
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/riddhinsanghvi/)
 
 ## 🧰 Stack & tools
-\`Python\` \`TypeScript\` \`JavaScript\` \`Burp Suite\` \`Semgrep\` \`Fortify\` \`Trivy\` \`OWASP Top 10\` \`GitHub Actions\`
+`Python` `TypeScript` `JavaScript` `Burp Suite` `Semgrep` `Fortify` `Trivy` `OWASP Top 10` `GitHub Actions`
 
 ## 📌 Pinned
 - **appsec-agent**: SAST + DAST scanner with an AI triage and verifier loop, and a CI gate that fails PRs on real findings
